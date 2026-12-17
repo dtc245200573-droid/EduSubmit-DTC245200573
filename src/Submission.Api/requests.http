@@ -1,0 +1,24 @@
+### 1. GET Root API
+GET http://localhost:5187/
+
+### 2. GET Hello voi tieng Anh
+GET http://localhost:5187/hello/An?language=en
+
+### 3. POST Greetings hop le
+POST http://localhost:5187/greetings
+Content-Type: application/json
+
+{
+  "name": "Binh"
+}
+
+### 4. POST Greetings voi ten rong (Loi 400)
+POST http://localhost:5187/greetings
+Content-Type: application/json
+
+{
+  "name": ""
+}
+
+### 5. GET Hello voi tieng Nhat (Sau khi sua code 8.5)
+GET http://localhost:5187/hello/An?language=ja
